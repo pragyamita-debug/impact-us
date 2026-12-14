@@ -9,7 +9,7 @@ Plain HTML / CSS / JS — no build step. Published with GitHub Pages.
 | Tab | File | What's on it |
 |---|---|---|
 | Home | `index.html` | "This could welcome your first career opportunity" + photo, the visibility problem, survey numbers as flipping tarot cards, "who would you invite?" (Jordan vs Morgan), the IMPACTUS Playbook flip-book (first-visitor guide), explainer video |
-| Our IMPACT | `impact.html` | Three stages (portfolio → digital presence → career opportunity), Excelerate cohort promotion (links to 4excelerate.org), video |
+| Our IMPACT | `impact.html` | Three stages (portfolio → digital presence → career opportunity), video |
 | About us | `about.html` | Scroll-in headlines, photos, 270K+ / 190+, V-Empower Ventures |
 | FAQ | `faq.html` | Six questions |
 | Join us | `join.html` | Register-interest form — **not connected yet: nothing is sent or stored** |
@@ -21,5 +21,5 @@ Styles: `css/styles.css` + `css/home.css` (design system, flip-book) + `css/impa
 Scripts: `js/main.js` (nav, reveal, flip-book, video) + `js/impact.js` (tarot cards, word reveal, hiring exercise, quiz, form).
 
 ## Explainer video
-`assets/video/impactus-explainer.mp4` (2:46, 1280×720): original motion graphics in the site's style, offline neural
+`assets/video/impactus-explainer.mp4` (2:31, 1280×720): original motion graphics in the site's style, offline neural
 text-to-speech voice-over (Kokoro, voice "af_heart") and an original synthesised music bed. Script follows the site copy.
