@@ -1,14 +1,265 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>IMPACTUS — Make your work known</title><meta name="description" content="This could cost you your first career opportunity. And it’s not your grades or skills."/><meta property="og:title" content="IMPACTUS — Make your work known"/><meta property="og:description" content="This could cost you your first career opportunity. And it’s not your grades or skills."/><meta property="og:image" content="assets/video/impactus-explainer-poster.jpg"/><meta name="theme-color" content="#fcf9ff"/><link rel="icon" type="image/png" href="assets/img/favicon.png"/><link rel="stylesheet" href="css/site.css"/></head><body><a class="skip" href="#main">Skip to content</a><header><nav><a class="brand" href="index.html">IMPACTUS</a><button aria-label="Toggle navigation" class="mobile" onclick="document.querySelector('.links').classList.toggle('open')">☰</button><div class="links"><a href="index.html">Home</a><a href="impact.html">Our IMPACT</a><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="join.html">Join us</a></div><a class="btn" href="check.html">Check my readiness ↗</a></nav></header><main id="main">
-<section class="page active" id="home">
-<div class="wrap cleanhero"><h1>This could cost you your first career opportunity.</h1><p class="lead">And it’s not your grades or skills.</p><button class="btn" onclick="document.getElementById('home-problem').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})">Find out now</button></div>
-<div class="dark" id="home-problem"><div class="wrap problem"><h2>You may be ready to work, but do the right people know what you can do?</h2><p>If your work is hidden, your profile says little about you and your network stops at college, the right opportunities may never come your way.</p></div></div>
-<div class="wrap homefacts"><h2>Getting an opportunity starts before you submit an application.</h2><div class="grid two"><div class="fact"><div class="num">67–73%</div><p>of surveyed employers consider demonstrated skills when hiring.</p><a class="source" href="https://www.naceweb.org/job-market/trends-and-predictions/employer-use-of-skills-based-hiring-practices-grows" rel="noopener" target="_blank" title="67% of GPA-screening employers and 73% of non-screening employers">NACE Job Outlook 2026 · US ↗</a></div><div class="fact"><div class="num">73%</div><p>of surveyed people had secured a work opportunity through a personal introduction or connection.</p><a class="source" href="https://news.linkedin.com/2020/october/helping-job-seekers-take-their-next-step" rel="noopener" target="_blank">LinkedIn US survey, 2020 ↗</a></div></div></div>
-<div class="tint" id="candidate-test"><div class="wrap"><h2>If you were hiring, who would you invite for an interview?</h2><p class="lead">Imagine hiring a junior marketing analyst in Chicago. Jordan and Morgan have the same degree, GPA and project experience. Here’s what you can see about each of them.</p><div class="grid two" id="hirechoices">
-<button aria-pressed="false" class="choice candidate" onclick="hireChoice(this,'A')"><div class="row"><div class="avatar initials mutedavatar">JT</div><div><h3>Jordan Taylor</h3><div class="mini">Chicago, IL · Class of 2026</div></div></div><div class="candidatebody"><div><strong>Education</strong><p>B.S. in Marketing · 3.5 GPA</p></div><div><strong>Personal brand</strong><p>LinkedIn has only a name, degree and “Open to Work.”</p></div><div><strong>Visibility &amp; proof</strong><p>No public portfolio. Class projects remain on a laptop.</p></div><div><strong>Professional network</strong><p>No industry connections or conversations beyond college.</p></div><div><strong>Approach to work</strong><p>Sends the same resume to online opportunity listings and waits.</p></div></div><span class="btn outline">Choose Jordan</span></button>
-<button aria-pressed="false" class="choice candidate" onclick="hireChoice(this,'B')"><div class="row"><div class="avatar initials">MC</div><div><h3>Morgan Chen</h3><div class="mini">Chicago, IL · Class of 2026</div></div></div><div class="candidatebody"><div><strong>Education</strong><p>B.S. in Marketing · 3.5 GPA</p></div><div><strong>Personal brand</strong><p>Clear identity as a marketing analyst focused on customer insights.</p></div><div><strong>Visibility &amp; proof</strong><p>Search-ready portfolio and LinkedIn showcase real projects and findings.</p></div><div><strong>Professional network</strong><p>Connects with alumni, analysts and recruiters; starts relevant conversations.</p></div><div><strong>Approach to work</strong><p>Targets suitable roles and sends tailored introductions with links to relevant work.</p></div></div><span class="btn outline">Choose Morgan</span></button></div><p class="source">Fictional candidates with equivalent qualifications.</p>
-<div hidden="" id="selfstage"><h2>Which of these profiles is closest to yours today?</h2><p aria-live="polite" class="lead" id="hirefeedback"></p><div class="grid two" id="selfchoices"><button aria-pressed="false" class="choice" onclick="selfChoice(this,'A')"><h3>I'm more like Jordan.</h3><p>My skills are mostly on my resume, and I’m still trying to build my professional presence and network.</p></button><button aria-pressed="false" class="choice" onclick="selfChoice(this,'B')"><h3>I'm more like Morgan.</h3><p>My work is visible, I have relevant professional relationships, and I actively pursue suitable opportunities.</p></button></div></div><div aria-live="polite" class="cta" hidden="" id="homeoutcome"></div></div></div>
-<div class="wrap possibility"><h2>Imagine being known for your work before you reach out for an opportunity.</h2><p class="lead">A professional portfolio and personal brand make it easier to introduce yourself, start conversations and show why you fit an opportunity.</p></div>
-<div class="wrap"><div class="cta homefinal"><div><h2>Are you ready to get noticed and chosen?</h2><p>Discover what’s holding you back before it’s too late.</p></div><a class="btn" href="check.html">Check my readiness ↗</a></div></div></section>
-</main><footer><div class="wrap"><div><a class="brand" href="index.html">IMPACTUS</a><p>Part of V-Empower Ventures · Dubai, UAE</p></div><div><a href="impact.html">Our IMPACT</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="join.html">Join us</a><a href="https://vempowerventures.com/" rel="noopener" target="_blank">V-Empower Ventures ↗</a></div></div></footer>
-<script src="js/site.js"></script></body></html>
+<!doctype html>
+<html lang="en" data-theme="lavender">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ImpactUs — From Invisible to Interviewed. Guaranteed.</title>
+  <meta name="description" content="Recruiters search before they call. ImpactUs builds you a powerful digital profile, gets it discovered on Google, and gives you 1:1 expert guidance until your first interview. Guaranteed." />
+  <meta property="og:title" content="ImpactUs — From Invisible to Interviewed. Guaranteed." />
+  <meta property="og:description" content="Search your name on Google. What does a recruiter find? Let's change that, and get you your first interview." />
+  <meta property="og:image" content="assets/img/logo.png" />
+  <meta name="theme-color" content="#fff6fa" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand" aria-label="ImpactUs home">
+      <img src="assets/img/logo.png" alt="ImpactUs" class="brand__logo" width="140" height="48" />
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="index.html" class="is-active" aria-current="page">Home</a>
+      <a href="program.html">Program</a>
+      <a href="success-stories.html">Success Stories</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+
+    <div class="nav__right">
+      <a href="apply.html" class="btn btn--primary btn--sm">Apply Now <span class="arrow">→</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20v-4M9 20v-7M13 20v-10M17 20V7M21 20V4M3 20h19"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="12" cy="7" r="2.6"/><circle cx="5.5" cy="9" r="2"/><circle cx="18.5" cy="9" r="2"/><path d="M7 19a5 5 0 0 1 10 0M1.8 17.5a3.7 3.7 0 0 1 5.2-3.2M22.2 17.5a3.7 3.7 0 0 0-5.2-3.2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4.5"/><circle cx="11" cy="13" r="1"/><path d="M11 13l8-8M16 5h3v3"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 11h6M9 14h6M9 17h4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol>
+  </defs>
+</svg>
+
+<main class="page page--home">
+
+<!-- ============ HERO (reference panel 1) ============ -->
+<section class="h-hero">
+  <div class="container h-hero__grid">
+    <div class="h-hero__copy">
+      <h1 class="h-hero__title reveal">
+        From Invisible to<br />Interviewed.<br />
+        <span class="h-under">Guaranteed!</span>
+      </h1>
+      <p class="h-hero__sub reveal">Build a powerful digital profile, get expert guidance, and be interview-ready for real opportunities.</p>
+    </div>
+
+    <div class="h-hero__visual reveal">
+      <div class="h-hero__photo">
+        <img src="assets/img/ref-hero.jpg" alt="Two young friends laughing together over a phone" width="1200" height="900" />
+      </div>
+      <svg class="h-swoosh" viewBox="0 0 300 200" aria-hidden="true"><defs><linearGradient id="swg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff7cc0" stop-opacity="0"/><stop offset=".45" stop-color="#e6157a"/><stop offset="1" stop-color="#ff5aa8"/></linearGradient></defs><path d="M20 190 C 120 175, 230 120, 290 20" /></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE BOOK (reference panels 2–6, one per spread) ============ -->
+<section class="book-sec" id="book">
+  <div class="container">
+    <div class="book-head reveal">
+      <span class="eyebrow">The ImpactUs Playbook</span>
+      <h2>Everything between you and your <span class="hl">first interview.</span></h2>
+      
+    </div>
+
+    <nav class="book-tabs reveal" aria-label="Book chapters">
+      <button data-goto="1">Program</button>
+      <button data-goto="3">How It Works</button>
+      <button data-goto="5">Watch</button>
+      <button data-goto="7">Success Stories</button>
+      <button data-goto="9">FAQ</button>
+      <button data-goto="10" class="is-hot">Apply</button>
+    </nav>
+
+    <div class="book reveal" id="bookEl">
+      <div class="book__stage" id="bookStage">
+
+        <!-- p0 · FRONT COVER -->
+        <article class="bpage bpage--cover" data-p="0">
+          <img src="assets/img/logo-mark.png" alt="" class="cover__mark" />
+          <p class="cover__kicker">The ImpactUs Playbook</p>
+          <h3 class="cover__title">How to go from<br /><em>invisible</em> to<br /><span>interviewed.</span></h3>
+          <p class="cover__sub">5 chapters · 2-minute read</p>
+          <button class="cover__open" data-next>Open the book →</button>
+        </article>
+
+        <!-- ===== Spread 1 · PROGRAM ===== -->
+        <article class="bpage bpage--lead" data-p="1">
+          <span class="bp-eyebrow">The ImpactUs Program</span>
+          <h3 class="bp-head">A Focused Journey<br />to <span class="hl">Get You Interviewed.</span></h3>
+          <span class="bp-rule"></span>
+          <p class="bp-text">A structured program to build your digital identity, grow your visibility, and move closer to real opportunities.</p>
+          <span class="bp-num">1</span>
+        </article>
+        <article class="bpage bpage--center" data-p="2">
+          <div class="bp-tiles">
+            <div class="bp-tile"><svg aria-hidden="true"><use href="#i-laptop"/></svg><b>Build Your Profile</b><small>Create a professional website that represents you.</small></div>
+            <div class="bp-tile"><svg aria-hidden="true"><use href="#i-target"/></svg><b>Boost Your Reach</b><small>Get discovered by recruiters through Google, SEO, and digital marketing.</small></div>
+            <div class="bp-tile"><svg aria-hidden="true"><use href="#i-team"/></svg><b>Get Guidance</b><small>1:1 support to sharpen your profile and interview readiness.</small></div>
+          </div>
+          <span class="bp-num">2</span>
+        </article>
+
+        <!-- ===== Spread 2 · HOW IT WORKS ===== -->
+        <article class="bpage bpage--lead" data-p="3">
+          <span class="bp-eyebrow">A Simple, Guided Journey.</span>
+          <h3 class="bp-head">From Your Experience<br />to <span class="hl">Real Opportunities.</span></h3>
+          <span class="bp-rule"></span>
+          <span class="bp-num">3</span>
+        </article>
+        <article class="bpage bpage--center" data-p="4">
+          <ol class="bp-flow">
+            <li><span class="bp-ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><b>Share<br />Your Details</b></li>
+            <li><span class="bp-ic"><svg aria-hidden="true"><use href="#i-laptop"/></svg></span><b>Get Your<br />Digital Profile</b></li>
+            <li><span class="bp-ic"><svg aria-hidden="true"><use href="#i-search"/></svg></span><b>Be<br />Discoverable</b></li>
+            <li><span class="bp-ic"><svg aria-hidden="true"><use href="#i-team"/></svg></span><b>Get<br />Expert Support</b></li>
+            <li><span class="bp-ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></span><b>Move Closer<br />to Opportunities</b></li>
+          </ol>
+          <span class="bp-num">4</span>
+        </article>
+
+        <!-- ===== Spread 3 · SEE IT IN ACTION ===== -->
+        <article class="bpage bpage--lead" data-p="5">
+          <span class="bp-eyebrow">See It in Action</span>
+          <h3 class="bp-head bp-head--xl">How<br /><span class="hl">Impactus<br />Works</span></h3>
+          <svg class="bp-arrow" viewBox="0 0 120 60" aria-hidden="true"><path d="M6 8 C 10 48, 70 56, 108 36"/><path d="M96 26l13 10-15 6"/></svg>
+          <span class="bp-num">5</span>
+        </article>
+        <article class="bpage bpage--center" data-p="6">
+          <a href="#how" class="bp-video" data-play aria-label="Play the How It Works walkthrough">
+            <img src="assets/img/ref-video.jpg" alt="A young professional at a laptop in a meeting" width="1200" height="600" />
+            <span class="bp-video__play" aria-hidden="true">▶</span>
+            <span class="bp-video__bar"><span>▶</span><span>🔊</span><span>0:00 / 1:53</span><i></i><span>⛶</span></span>
+          </a>
+          <span class="bp-num">6</span>
+        </article>
+
+        <!-- ===== Spread 4 · SUCCESS STORIES ===== -->
+        <article class="bpage bpage--lead" data-p="7">
+          <span class="bp-eyebrow">Real People. Real Progress.</span>
+          <h3 class="bp-head bp-head--xl">Profiles That<br /><span class="hl h-under h-under--gold">Got Noticed.</span></h3>
+          <span class="bp-num">7</span>
+        </article>
+        <article class="bpage bpage--center" data-p="8">
+          <div class="bp-people">
+            <a href="success-stories.html" class="bp-person"><img src="assets/img/ref-smith.jpg" alt="Smith" /><b>Smith</b><small>Landed his first interview within weeks.</small></a>
+            <a href="success-stories.html" class="bp-person"><img src="assets/img/ref-sandra.jpg" alt="Sandra" /><b>Sandra</b><small>Got noticed by global companies and secured an interview.</small></a>
+            <a href="success-stories.html" class="bp-person"><img src="assets/img/ref-kabir.jpg" alt="Kabir" /><b>Kabir</b><small>Built a strong digital profile and opened doors to international opportunities.</small></a>
+          </div>
+          <span class="bp-num">8</span>
+        </article>
+
+        <!-- ===== Spread 5 · FAQ + APPLY ===== -->
+        <article class="bpage bpage--center" data-p="9">
+          <h3 class="bp-head bp-head--md">Frequently Asked <span class="hl">Questions</span></h3>
+          <div class="bp-faq">
+            <details><summary>Do you guarantee an interview?</summary><p>Yes. We work with you on profile, visibility and outreach until your first interview is booked.</p></details>
+            <details><summary>How is my profile discovered by recruiters?</summary><p>Your website is optimised for Google (SEO) and promoted through digital marketing, so you show up when recruiters search your name and role.</p></details>
+            <details><summary>What does my digital profile include?</summary><p>A professional personal website built from your CV: about, skills, projects and proof of work, linked with your LinkedIn.</p></details>
+            <details><summary>What kind of support will I get?</summary><p>1:1 expert guidance: profile reviews, outreach strategy and interview preparation.</p></details>
+          </div>
+          <span class="bp-num">9</span>
+        </article>
+        <article class="bpage bpage--apply" data-p="10">
+          <svg class="bp-path" viewBox="0 0 120 80" aria-hidden="true"><path d="M14 42c-6 0-10 4-10 10 0 8 10 20 10 20s10-12 10-20c0-6-4-10-10-10z"/><circle cx="14" cy="52" r="3"/><path class="dash" d="M28 56 C 50 50, 50 20, 82 26"/><path d="M90 40V6M90 6h22l-6 7 6 7H90"/></svg>
+          <h3 class="bp-head">Discover the path<br />for your CV to<br /><span class="hl h-under h-under--gold">recruiter’s desk.</span></h3>
+          <a href="apply.html" class="btn btn--primary btn--lg">Find the Way <span class="arrow">→</span></a>
+          <span class="bp-num">10</span>
+        </article>
+
+        <!-- p11 · BACK COVER -->
+        <article class="bpage bpage--cover" data-p="11">
+          <p class="cover__kicker">The end?</p>
+          <h3 class="cover__title">Not quite.<br /><span>Your first interview</span><br />is page one.</h3>
+          <a href="apply.html" class="cover__open">Write it with us →</a>
+          <button class="cover__restart" data-goto="0">↺ Read again</button>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="book-ctrl">
+      <button class="car-btn" id="bookPrev" aria-label="Previous page">←</button>
+      <span class="book-ctrl__count" id="bookCount" aria-live="polite">Cover</span>
+      <button class="car-btn" id="bookNext" aria-label="Next page">→</button>
+      <button class="car-btn book-ctrl__auto" id="bookAuto" aria-label="Stop automatic page turning">❚❚</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO: How Impactus Works (same player as the How It Works page) ============ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow reveal">See It in Action</span>
+      <h2 class="reveal">How <span class="hl">Impactus Works</span></h2>
+    </div>
+
+    <div class="promo reveal">
+        <video class="promo__video" id="promoVideo" src="assets/video/impactus-explainer.mp4" poster="assets/video/impactus-explainer-poster.jpg" controls muted playsinline preload="metadata" aria-label="ImpactUs explainer video: how your CV becomes a website, gets found on Google and lands your first interview"></video>
+        <button class="promo__sound" id="promoSound" type="button">🔊 Play with sound</button>
+      </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta-band">
+  <div class="container cta-band__inner cta-band__inner--path reveal">
+    <svg class="cta-path" viewBox="0 0 120 80" aria-hidden="true"><path d="M14 42c-6 0-10 4-10 10 0 8 10 20 10 20s10-12 10-20c0-6-4-10-10-10z"/><circle cx="14" cy="52" r="3"/><path class="dash" d="M28 56 C 50 50, 50 20, 82 26"/><path d="M90 40V6M90 6h22l-6 7 6 7H90"/></svg>
+    <h2>Discover the path for your CV to <span class="cta-under">recruiter’s desk.</span></h2>
+    <div class="cta-band__btns">
+      <a href="apply.html" class="btn btn--primary btn--lg">Find the Way <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="brand brand--light">
+        <img src="assets/img/logo-mark.png" alt="" class="brand__mark" width="34" height="32" />
+        <span class="brand__word">Impact<span>Us</span></span>
+      </a>
+      <p class="footer__tag">Get discovered. Get chosen.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="program.html">Program</a><a href="success-stories.html">Success Stories</a><a href="how-it-works.html">How It Works</a>
+    </div>
+    <div>
+      <h5>More</h5>
+      <a href="about.html">About</a><a href="faq.html">FAQ</a><a href="apply.html">Apply</a>
+    </div>
+  </div>
+  <div class="container footer__base">© <span id="year">2026</span> ImpactUs. All rights reserved.</div>
+</footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
