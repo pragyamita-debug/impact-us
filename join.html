@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" data-theme="lavender">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IMPACTUS — Join us</title>
+  <meta name="description" content="Tell us what you're working toward and register your interest in IMPACTUS." />
+  <meta property="og:title" content="IMPACTUS — Join us" />
+  <meta property="og:description" content="Tell us what you're working toward and register your interest in IMPACTUS." />
+  <meta property="og:image" content="assets/img/logo.png" />
+  <meta name="theme-color" content="#fff6fa" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261214" />
+  <link rel="stylesheet" href="css/home.css?v=20261214" />
+  <link rel="stylesheet" href="css/impact.css?v=20261214" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand" aria-label="IMPACTUS home">
+      <img src="assets/img/logo.png" alt="IMPACTUS" class="brand__logo" width="140" height="48" />
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="impact.html">Our IMPACT</a>
+      <a href="about.html">About us</a>
+      <a href="faq.html">FAQ</a>
+      <a href="join.html" class="is-active" aria-current="page">Join us</a>
+    </nav>
+    <div class="nav__right">
+      <a href="check.html" class="btn btn--primary btn--sm">Check my readiness <span class="arrow">↗</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="page page--join">
+
+<section class="section section--page section--alt">
+  <div class="container join">
+    <div>
+      <h1 class="words">Don't let your next opportunity pass you by.</h1>
+      <p class="lead reveal">Tell us what you're working toward and register your interest in IMPACTUS.</p>
+      <a class="btn btn--outline reveal" href="check.html">Not sure? Check your readiness</a>
+      <div class="join__pic reveal"><img src="assets/img/ref-hero.jpg" alt="Two young friends laughing together over a phone" loading="lazy" /></div>
+    </div>
+    <form class="form reveal" id="interest">
+      <h3>Register your interest</h3>
+      <label><span>Name</span><input id="name" name="name" type="text" autocomplete="name" required /></label>
+      <label><span>Email</span><input id="email" name="email" type="email" autocomplete="email" required /></label>
+      <label><span>I'm working towards</span>
+        <select id="goal" name="goal" required>
+          <option value="">Select a goal</option>
+          <option>My first career opportunity</option>
+          <option>My first client</option>
+          <option>Building my personal brand</option>
+          <option>Exploring my options</option>
+        </select>
+      </label>
+      <button class="btn btn--primary btn--block" type="submit">Register interest</button>
+      <p class="form__note">This form does not submit or store your details.</p>
+      <p class="form__result" id="interestResult" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="brand brand--light">
+        <img src="assets/img/logo-mark.png" alt="" class="brand__mark" width="34" height="32" />
+        <span class="brand__word">Impact<span>Us</span></span>
+      </a>
+      <p class="footer__tag">Part of V-Empower Ventures · Dubai, UAE</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="impact.html">Our IMPACT</a><a href="about.html">About us</a><a href="check.html">Check my readiness</a>
+    </div>
+    <div>
+      <h5>More</h5>
+      <a href="faq.html">FAQ</a><a href="join.html">Join us</a><a href="https://vempowerventures.com/" target="_blank" rel="noopener">V-Empower Ventures ↗</a>
+    </div>
+  </div>
+  <div class="container footer__base">© <span id="year">2026</span> IMPACTUS. All rights reserved.</div>
+</footer>
+
+<script src="js/main.js?v=20261214"></script>
+<script src="js/impact.js?v=20261214"></script>
+</body>
+</html>

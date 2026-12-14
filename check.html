@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-theme="lavender">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IMPACTUS — Career Readiness Check</title>
+  <meta name="description" content="Answer six questions to discover what could be standing between you and your first career opportunity." />
+  <meta property="og:title" content="IMPACTUS — Career Readiness Check" />
+  <meta property="og:description" content="Answer six questions to discover what could be standing between you and your first career opportunity." />
+  <meta property="og:image" content="assets/img/logo.png" />
+  <meta name="theme-color" content="#fff6fa" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261214" />
+  <link rel="stylesheet" href="css/home.css?v=20261214" />
+  <link rel="stylesheet" href="css/impact.css?v=20261214" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="brand" aria-label="IMPACTUS home">
+      <img src="assets/img/logo.png" alt="IMPACTUS" class="brand__logo" width="140" height="48" />
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="impact.html">Our IMPACT</a>
+      <a href="about.html">About us</a>
+      <a href="faq.html">FAQ</a>
+      <a href="join.html">Join us</a>
+    </nav>
+    <div class="nav__right">
+      <a href="check.html" class="btn btn--primary btn--sm">Check my readiness <span class="arrow">↗</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main class="page page--check">
+
+<section class="section section--page">
+  <div class="container container--narrow">
+    <span class="eyebrow reveal">Career Readiness Check</span>
+    <h1 class="words" style="font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.03em;margin-top:10px">Would you be ready if an opportunity appeared today?</h1>
+    <p class="lead reveal" style="margin-top:18px">Answer six questions to discover what could be standing between you and your first career opportunity.</p>
+    <form class="quiz" id="quiz"><div id="questions"></div><div class="quiz__actions"><button class="btn btn--primary btn--lg" type="submit">Show my result ↗</button></div></form>
+    <div class="result" id="result" aria-live="polite"></div>
+    <p class="note" style="margin-top:20px">A self-reflection tool, not a validated assessment or prediction of career success. Your answers stay in this browser session.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="index.html" class="brand brand--light">
+        <img src="assets/img/logo-mark.png" alt="" class="brand__mark" width="34" height="32" />
+        <span class="brand__word">Impact<span>Us</span></span>
+      </a>
+      <p class="footer__tag">Part of V-Empower Ventures · Dubai, UAE</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="impact.html">Our IMPACT</a><a href="about.html">About us</a><a href="check.html">Check my readiness</a>
+    </div>
+    <div>
+      <h5>More</h5>
+      <a href="faq.html">FAQ</a><a href="join.html">Join us</a><a href="https://vempowerventures.com/" target="_blank" rel="noopener">V-Empower Ventures ↗</a>
+    </div>
+  </div>
+  <div class="container footer__base">© <span id="year">2026</span> IMPACTUS. All rights reserved.</div>
+</footer>
+
+<script src="js/main.js?v=20261214"></script>
+<script src="js/impact.js?v=20261214"></script>
+</body>
+</html>
