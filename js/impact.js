@@ -123,3 +123,22 @@
     $('#interestResult').textContent = 'Your details have not been submitted. Registration is not open yet.';
   });
 })();
+
+/* video chapters: jump to a part of the explainer */
+(function () {
+  var v = document.getElementById('promoVideo');
+  if (!v) return;
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-seek]'));
+  chips.forEach(function (b) {
+    b.addEventListener('click', function () {
+      v.currentTime = +b.dataset.seek; v.muted = false; v.volume = 1;
+      var s = document.getElementById('promoSound'); if (s) s.hidden = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+  });
+  v.addEventListener('timeupdate', function () {
+    var on = null;
+    chips.forEach(function (b) { if (v.currentTime + 0.3 >= +b.dataset.seek) on = b; });
+    chips.forEach(function (b) { b.classList.toggle('is-on', b === on); });
+  });
+})();

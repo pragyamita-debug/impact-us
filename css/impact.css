@@ -205,3 +205,14 @@ canvas.globe { position: absolute; pointer-events: none; z-index: 0; }
   .globe--center { width: 560px; height: 560px; opacity: .55; }
   .globe--side { width: 460px; height: 460px; right: -220px; opacity: .6; }
 }
+
+/* ---------- video chapters + problem points ---------- */
+.chaps { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 18px; }
+.chap { font: inherit; font-size: .88rem; font-weight: 600; color: var(--text); background: var(--surface); border: 1.5px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; transition: .2s; }
+.chap small { color: var(--muted); font-weight: 500; margin-left: 4px; }
+.chap:hover { border-color: var(--accent); color: var(--accent); }
+.chap.is-on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chap.is-on small { color: #ffd6ea; }
+.pchips { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 30px; }
+.pchip { border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); border-radius: 999px; padding: 10px 18px; font-weight: 600; color: #fff; }
+.pchip b { color: #ffb3d6; margin-right: 8px; }

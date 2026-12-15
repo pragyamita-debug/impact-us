@@ -293,7 +293,7 @@
     var playPromo = function () { var p = promo.play(); if (p && p.catch) p.catch(function () {}); };
     var soundBtn = $('#promoSound');
     var withSound = function () {
-      promo.muted = false; promo.volume = 1; promo.currentTime = 0; playPromo();
+      promo.muted = false; promo.volume = 1; promo.currentTime = +(promo.dataset.start || 0); playPromo();
       if (soundBtn) soundBtn.hidden = true;
     };
     if (soundBtn) soundBtn.addEventListener('click', withSound);
@@ -303,13 +303,13 @@
         e.preventDefault();
         promo.muted = false; if (soundBtn) soundBtn.hidden = true;
         promo.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
-        promo.currentTime = 0; setTimeout(playPromo, reduceMotion ? 0 : 600);
+        promo.currentTime = +(promo.dataset.start || 0); setTimeout(playPromo, reduceMotion ? 0 : 600);
       });
     });
     if (params.get('play')) { setTimeout(playPromo, 500); }
     else if ('IntersectionObserver' in window && !reduceMotion) {
       var vio = new IntersectionObserver(function (en) {
-        if (en[0].isIntersecting) { if (promo.currentTime === 0) playPromo(); vio.disconnect(); }
+        if (en[0].isIntersecting) { if (promo.paused) playPromo(); vio.disconnect(); }
       }, { threshold: 0.6 });
       vio.observe(promo);
     }

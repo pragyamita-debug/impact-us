@@ -21,5 +21,10 @@ Styles: `css/styles.css` + `css/home.css` (design system, flip-book) + `css/impa
 Scripts: `js/main.js` (nav, reveal, flip-book, video) + `js/impact.js` (tarot cards, word reveal, hiring exercise, quiz, form) + `js/globe.js` (rotating globe backgrounds: home hero, home problem band, Our IMPACT hero, About "spans the globe").
 
 ## Explainer video
-`assets/video/impactus-explainer.mp4` (2:31, 1280×720): original motion graphics in the site's style over a rotating dotted globe with connection arcs, offline neural
+`assets/video/impactus-explainer-v3.mp4` (2:31, 1280×720): original motion graphics in the site's style over a rotating dotted globe with connection arcs, offline neural
 text-to-speech voice-over (Kokoro, voice "af_heart") and an original synthesised music bed. Script follows the site copy.
+
+The video plays on Home (right under the headline, from the start), Our IMPACT (from the three stages, 1:20) and
+About us (from "spans the globe", 2:07). Chapter buttons under each player jump to: Start 0:00 · The problem 0:04 ·
+Survey numbers 0:17 · Who would you invite? 0:36 · Our IMPACT path 1:20 · About us 2:07 · Are you ready? 2:20.
+When the video changes, give it a new file name (e.g. `-v4`) so browsers don't keep showing the cached old one.

@@ -13,9 +13,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20261215" />
-  <link rel="stylesheet" href="css/home.css?v=20261215" />
-  <link rel="stylesheet" href="css/impact.css?v=20261215" />
+  <link rel="stylesheet" href="css/styles.css?v=20261215b" />
+  <link rel="stylesheet" href="css/home.css?v=20261215b" />
+  <link rel="stylesheet" href="css/impact.css?v=20261215b" />
 </head>
 <body>
 
@@ -65,11 +65,31 @@
   </div>
 </section>
 
+<section class="section" id="how">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow reveal">Watch first</span>
+      <h2 class="reveal">How <span class="hl">IMPACTUS works</span></h2>
+      <p class="lead reveal">Watch the whole story in 2½ minutes, or jump to a chapter.</p>
+    </div>
+    <div class="promo reveal">
+      <video class="promo__video" id="promoVideo" data-start="0" src="assets/video/impactus-explainer-v3.mp4#t=0" poster="assets/video/impactus-explainer-v3-poster.jpg" controls muted playsinline preload="metadata" aria-label="IMPACTUS explainer video"></video>
+      <button class="promo__sound" id="promoSound" type="button">🔊 Play with sound</button>
+    </div>
+    <div class="chaps reveal" role="group" aria-label="Video chapters"><button type="button" class="chap is-on" data-seek="0">Start <small>0:00</small></button><button type="button" class="chap" data-seek="4.3">The problem <small>0:04</small></button><button type="button" class="chap" data-seek="17.5">Survey numbers <small>0:17</small></button><button type="button" class="chap" data-seek="36.7">Who would you invite? <small>0:36</small></button><button type="button" class="chap" data-seek="80.8">Our IMPACT path <small>1:20</small></button><button type="button" class="chap" data-seek="127.2">About us <small>2:07</small></button><button type="button" class="chap" data-seek="140">Are you ready? <small>2:20</small></button></div>
+  </div>
+</section>
+
 <section class="section section--navy has-globe" id="home-problem" style="scroll-margin-top:70px;padding-bottom:190px">
   <canvas class="globe globe--rise" data-mode="navy" aria-hidden="true"></canvas>
   <div class="container problem">
     <h2 class="words">You may be ready to work, but do the right people know what you can do?</h2>
     <p class="reveal">If your work is hidden, your profile says little about you and your network stops at college, the right opportunities may never come your way.</p>
+    <div class="pchips">
+      <span class="pchip reveal"><b>01</b>Your work is hidden</span>
+      <span class="pchip reveal"><b>02</b>Your profile says little about you</span>
+      <span class="pchip reveal"><b>03</b>Your network stops at college</span>
+    </div>
   </div>
 </section>
 
@@ -235,7 +255,7 @@
         </article>
         <article class="bpage bpage--center" data-p="8">
           <a href="#how" class="bp-video" data-play aria-label="Play the How IMPACTUS works video">
-            <img src="assets/video/impactus-explainer-poster.jpg" alt="Opening frame of the IMPACTUS explainer video" width="1280" height="720" />
+            <img src="assets/video/impactus-explainer-v3-poster.jpg" alt="Opening frame of the IMPACTUS explainer video" width="1280" height="720" />
             <span class="bp-video__play" aria-hidden="true">▶</span>
             <span class="bp-video__bar"><span>▶</span><span>🔊</span><span>0:00 / 2:31</span><i></i><span>⛶</span></span>
           </a>
@@ -279,19 +299,6 @@
   </div>
 </section>
 
-<section class="section" id="how">
-  <div class="container">
-    <div class="section__head">
-      <span class="eyebrow reveal">See it in action</span>
-      <h2 class="reveal">How <span class="hl">IMPACTUS works</span></h2>
-    </div>
-    <div class="promo reveal">
-      <video class="promo__video" id="promoVideo" src="assets/video/impactus-explainer.mp4" poster="assets/video/impactus-explainer-poster.jpg" controls muted playsinline preload="metadata" aria-label="IMPACTUS explainer video: get noticed before you apply — build your portfolio, activate your digital presence and land your career opportunity"></video>
-      <button class="promo__sound" id="promoSound" type="button">🔊 Play with sound</button>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="container">
     <div class="ready reveal">
@@ -324,8 +331,8 @@
   <div class="container footer__base">© <span id="year">2026</span> IMPACTUS. All rights reserved.</div>
 </footer>
 
-<script src="js/main.js?v=20261215"></script>
-<script src="js/impact.js?v=20261215"></script>
-<script src="js/globe.js?v=20261215"></script>
+<script src="js/main.js?v=20261215b"></script>
+<script src="js/impact.js?v=20261215b"></script>
+<script src="js/globe.js?v=20261215b"></script>
 </body>
 </html>
