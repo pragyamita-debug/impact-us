@@ -1,0 +1,62 @@
+/* IMPACTUS colour theme — orange, pink and violet (from "IMPACTUS — Make your work known").
+   Loaded last: overrides the earlier pink/navy palette without touching layout. */
+:root, [data-theme="lavender"] {
+  --ink: #151515; --paper: #fcf9ff; --violet: #5924a6; --magenta: #cf287d; --orange: #f47b29; --peach: #ffd1b2;
+  --grad-btn: linear-gradient(115deg, #a9400b, #bb236b, #5924a6);
+  --grad-dark: linear-gradient(120deg, #321438, #692149, #492477);
+  --grad-cta: linear-gradient(120deg, #ffe1c9, #fbd8ed, #e9d8ff);
+  --grad-text: linear-gradient(115deg, #f47b29, #cf287d, #5924a6);
+  --bg: #fcf9ff; --bg-2: #f1e9fa; --surface: #ffffff; --surface-2: #f8f0fc;
+  --text: #151515; --muted: #444444; --line: #e5d9ef; --card-border: #e5d9ef;
+  --accent: #cf287d; --accent-hover: #a8159d; --accent-ink: #ffffff; --accent-soft: #fae4f8;
+  --b: #cf287d; --b-soft: #fae4f8; --hl: #cf287d; --hl2: #cf287d;
+  --glow: rgba(187, 35, 107, .24); --shadow: 0 18px 44px rgba(53, 19, 79, .08);
+  --nav-bg: rgba(252, 249, 255, .94); --footer-bg: #321438; --footer-text: #e3d4f0; --screen-bg: #f8f0fc;
+  --wash-1: rgba(244, 123, 41, .14); --wash-2: rgba(89, 36, 166, .10);
+}
+body { background: var(--paper); color: var(--ink); }
+
+/* buttons */
+.btn--primary, .btn--primary:hover { background: var(--grad-btn); color: #fff; }
+.btn--primary:hover { filter: brightness(1.08); }
+.btn--outline:hover { color: var(--magenta); border-color: var(--magenta); }
+.nav__links a.is-active { border-bottom-color: #c52b78; }
+
+/* highlighted words: orange → pink → violet */
+.hl, .h-hero__title .hl, .bp-head .hl, h1 .hl, h2 .hl { background: var(--grad-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.eyebrow { color: #8b258e; }
+
+/* dark bands + footer */
+.section--navy, .footer { background: var(--grad-dark); }
+.section--navy .eyebrow, .pchip b { color: #ffc9e2; }
+.section--navy p, .section--navy .lead { color: #eee0fa; }
+.section--navy a:not(.btn) { color: #ffc9e2; }
+
+/* light tints and calls to action */
+.section--alt { background: #f1e9fa; }
+.hire { background: linear-gradient(180deg, #f1e9fa, var(--paper)); }
+.ready, .outcome { background: var(--grad-cta); border-color: transparent; }
+.cta-band { background: var(--grad-cta); }
+
+/* gradient numbers */
+.tarot__big, .stage__n, .bignum, .num { background: var(--grad-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ab-stats b { background: none; color: #fff; }
+.bar span { background: linear-gradient(90deg, var(--orange), var(--magenta), var(--violet)); }
+.stage li::marker { color: var(--magenta); }
+.cand__av { background: #ffc9e2; color: var(--ink); }
+.cand.is-picked { border-color: #a11c92; background: #fae4f8; }
+.chap.is-on { background: var(--grad-btn); border-color: transparent; }
+.chap.is-on small { color: #ffe1c9; }
+.quiz .opts label:has(input:checked) { background: #ffc9e2; border-color: #a8159d; color: var(--ink); }
+.home-facts, .fact { border-color: var(--line); }
+
+/* tarot card backs + flip-book covers use the dark gradient */
+.tarot__back { background: radial-gradient(circle at 50% 40%, #692149, #321438 75%); }
+.bpage { background: linear-gradient(160deg, #ffffff 0%, #f8f0fc 100%); }
+.bpage.bpage--cover { background: linear-gradient(150deg, #321438 0%, #692149 55%, #492477 100%); }
+.cover__kicker { color: #ffc9e2; }
+.cover__title span { color: #ffd1b2; }
+[data-theme="lavender"] .bp-eyebrow { color: #8b258e; }
+.h-under--gold::after { background: var(--orange); }
+.promo__sound { background: var(--grad-btn); }
+.cover__open { background: var(--grad-btn); color: #fff; }

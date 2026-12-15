@@ -17,11 +17,11 @@ Plain HTML / CSS / JS — no build step. Published with GitHub Pages.
 
 Old addresses (`program.html`, `how-it-works.html`, `success-stories.html`, `apply.html`) forward to the new pages.
 
-Styles: `css/styles.css` + `css/home.css` (design system, flip-book) + `css/impact.css` (new content).
+Styles: `css/styles.css` + `css/home.css` (design system, flip-book) + `css/impact.css` (new content) + `css/theme.css` (colour theme: orange → pink → violet gradients, plum dark bands, #fcf9ff background, #151515 text — loaded last).
 Scripts: `js/main.js` (nav, reveal, flip-book, video) + `js/impact.js` (tarot cards, word reveal, hiring exercise, quiz, form) + `js/globe.js` (rotating globe backgrounds: home hero, home problem band, Our IMPACT hero, About "spans the globe").
 
 ## Explainer video
-`assets/video/impactus-explainer-v3.mp4` (2:31, 1280×720): original motion graphics in the site's style over a rotating dotted globe with connection arcs, offline neural
+`assets/video/impactus-explainer-v4.mp4` (2:31, 1280×720): original motion graphics in the site's style over a rotating dotted globe with connection arcs, offline neural
 text-to-speech voice-over (Kokoro, voice "af_heart") and an original synthesised music bed. Script follows the site copy.
 
 The video plays on Home (right under the headline, from the start), Our IMPACT (from the three stages, 1:20) and
