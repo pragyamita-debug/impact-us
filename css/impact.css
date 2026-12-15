@@ -189,3 +189,19 @@
 .bp-steps b { font-size: .92rem; } .bp-steps small { font-size: .78rem; color: var(--muted); line-height: 1.35; }
 .bp-more { display: inline-block; margin-top: 12px; font-weight: 700; font-size: .88rem; color: var(--accent); text-decoration: none; }
 .bp-tile small { font-size: .78rem; }
+
+/* ---------- rotating globe backgrounds ---------- */
+.has-globe { position: relative; overflow: hidden; }
+.has-globe > .container { position: relative; z-index: 1; }
+canvas.globe { position: absolute; pointer-events: none; z-index: 0; }
+.globe--hero { width: 760px; height: 760px; right: -170px; top: 50%; transform: translateY(-46%); opacity: .95; }
+.globe--rise { width: 1100px; height: 1100px; left: 50%; bottom: -760px; transform: translateX(-50%); }
+.globe--center { width: 820px; height: 820px; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: .7; }
+.globe--side { width: 640px; height: 640px; right: -90px; top: 50%; transform: translateY(-50%); }
+.h-hero__photo { position: relative; z-index: 1; }
+@media (max-width: 860px) {
+  .globe--hero { width: 520px; height: 520px; right: -200px; top: auto; bottom: -140px; transform: none; }
+  .globe--rise { width: 760px; height: 760px; bottom: -560px; }
+  .globe--center { width: 560px; height: 560px; opacity: .55; }
+  .globe--side { width: 460px; height: 460px; right: -220px; opacity: .6; }
+}
